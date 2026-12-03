@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070B24">
+  <meta name="description" content="Explore the technology shaping our future, made for Computer Week.">
+  <title>Future.Tech — The Future Is Being Built Today</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-mood="explore" data-theme="light">
+  <div class="page-loader" aria-hidden="true">
+    <strong>FUTURE<span>.</span>TECH</strong>
+    <i></i>
+    <small>SYSTEMS ONLINE</small>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="scene-wipe" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Future Tech home"><span class="brand-mark" aria-hidden="true">✳</span> FUTURE<span class="brand-dot">.</span>TECH</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#ai">AI</a>
+        <a class="nav-link" href="#robots">Robots</a>
+        <a class="nav-link" href="#cities">Space &amp; Earth</a>
+        <a class="nav-link" href="#timeline">Timeline</a>
+        <a class="nav-link" href="#impact">Impact</a>
+        <a class="nav-link" href="#tech-quiz">Tech Quiz</a>
+        <a class="nav-link" href="#missions">Missions</a>
+        <a class="nav-link" href="#idea-lab">Idea Lab</a>
+        <a class="nav-link" href="#path-finder">Path Finder</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme"><span class="theme-toggle-icon" id="theme-toggle-icon" aria-hidden="true">☾</span><span id="theme-toggle-label">Dark mode</span></button>
+        <a class="button button-small nav-cta" href="#future">Explore the future <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER WEEK · 2026</p>
+        <h1 id="hero-title"><span class="hero-title-line">The Future Is</span><span class="gradient-text hero-title-line">Built By You</span></h1>
+        <p class="hero-lede">AI, robots, and cleaner cities are changing the world. What could you build next?</p>
+        <div class="hero-actions">
+          <a class="button" href="#ai">Start exploring <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#timeline">See the timeline <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="stat-row" aria-label="Future technology topics">
+          <span class="stat-chip reveal"><i class="chip-dot cyan"></i> AI everywhere</span>
+          <span class="stat-chip reveal"><i class="chip-dot violet"></i> Robots at work</span>
+          <span class="stat-chip reveal"><i class="chip-dot pink"></i> Cleaner energy</span>
+        </div>
+        <details class="atmosphere-control reveal">
+          <summary class="atmosphere-heading"><span class="atmosphere-label">PERSONALIZE THE LIGHT</span><span class="atmosphere-summary-end"><span class="live-tag"><i></i> LIVE</span><span class="atmosphere-chevron" aria-hidden="true">+</span></span></summary>
+          <div class="atmosphere-settings" role="group" aria-label="Whole-page light controls">
+            <span class="control-caption">SCENE</span>
+            <div class="mood-buttons" role="group" aria-label="Choose a page lighting scene">
+              <button class="mood-button is-active" type="button" data-mood="auto" aria-label="Auto, follow the section you are reading" aria-pressed="true">Auto</button>
+              <button class="mood-button" type="button" data-mood="explore" aria-pressed="false">Explore</button>
+              <button class="mood-button" type="button" data-mood="create" aria-pressed="false">Create</button>
+              <button class="mood-button" type="button" data-mood="dream" aria-pressed="false">Dream</button>
+              <button class="mood-button" type="button" data-mood="night" aria-pressed="false">Night</button>
+              <button class="mood-button" type="button" data-mood="off" aria-label="Turn off the page glow" aria-pressed="false">Off</button>
+            </div>
+            <div class="light-controls">
+              <label class="light-control" for="light-temperature">
+                <span class="light-control-heading">Color temperature <output id="temperature-value" for="light-temperature">3300K</output></span>
+                <input id="light-temperature" type="range" min="2700" max="4000" step="50" value="3300" aria-label="Color temperature">
+                <span class="range-ends"><span>Warm</span><span>Cool</span></span>
+              </label>
+              <label class="light-control" for="light-level">
+                <span class="light-control-heading">Glow strength <output id="light-level-value" for="light-level">70%</output></span>
+                <input id="light-level" type="range" min="0" max="100" step="5" value="70" aria-label="Glow strength">
+                <span class="range-ends"><span>Low</span><span>Bright</span></span>
+              </label>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="hero-visual reveal" aria-label="A glowing 3D illustration of a future core">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="" aria-hidden="true" loading="lazy">
+        <div class="core-glow" aria-hidden="true"></div>
+        <div class="core-scene" id="future-core">
+          <canvas id="future-canvas" aria-hidden="true"></canvas>
+          <svg class="core-fallback" viewBox="0 0 420 420" role="img" aria-labelledby="core-title core-desc">
+            <title id="core-title">The Future Core</title>
+            <desc id="core-desc">A glowing blue and violet sphere surrounded by orbital rings and tiny stars.</desc>
+            <defs>
+              <radialGradient id="core-sphere"><stop stop-color="#fff"/><stop offset=".16" stop-color="#a5f3fc"/><stop offset=".52" stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED" stop-opacity=".15"/></radialGradient>
+              <linearGradient id="core-ring"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+              <filter id="core-blur"><feGaussianBlur stdDeviation="8"/></filter>
+            </defs>
+            <g class="fallback-planet">
+              <circle cx="210" cy="210" r="94" fill="#22D3EE" opacity=".18" filter="url(#core-blur)"/>
+              <ellipse cx="210" cy="210" rx="158" ry="66" fill="none" stroke="url(#core-ring)" stroke-width="3" transform="rotate(-30 210 210)"/>
+              <ellipse cx="210" cy="210" rx="148" ry="78" fill="none" stroke="#22D3EE" stroke-opacity=".55" stroke-width="2" transform="rotate(52 210 210)"/>
+              <circle cx="210" cy="210" r="78" fill="url(#core-sphere)"/>
+              <path d="M132 210h156M155 171c38 28 73 53 110 78M156 250c38-27 72-52 108-78M210 132v156M178 140c36 43 54 80 64 140M242 140c-36 43-54 80-64 140" fill="none" stroke="#dffcff" stroke-opacity=".64" stroke-width="1.4"/>
+            </g>
+            <g class="fallback-stars" fill="#fff"><circle cx="74" cy="118" r="3"/><circle cx="327" cy="85" r="2"/><circle cx="354" cy="287" r="3"/><circle cx="99" cy="326" r="2"/><circle cx="296" cy="354" r="2"/></g>
+          </svg>
+          <span class="core-caption"><span class="caption-line"></span> FIG 01 <span>THE FUTURE CORE</span></span>
+        </div>
+        <div class="orbit-note note-one"><span class="note-icon">✦</span><span>Ideas become<br><b>possibilities</b></span></div>
+        <div class="orbit-note note-two"><span class="note-icon">↗</span><span>Made for a<br><b>better tomorrow</b></span></div>
+      </div>
+    </section>
+
+    <section class="fact-deck wrap" aria-labelledby="fact-deck-title">
+      <div class="fact-deck-heading reveal">
+        <p class="eyebrow"><span class="status-dot"></span> QUICK FACTS</p>
+        <h2 id="fact-deck-title">Past to future, in <span class="gradient-text">four facts</span></h2>
+      </div>
+      <div class="fact-grid">
+        <article class="fact-card reveal">
+          <span class="fact-index">01 · PAST TECHNOLOGY</span>
+          <h3>A computer that filled a room</h3>
+          <p>ENIAC was unveiled in 1946. It weighed about 30 tons and used around 18,000 vacuum tubes.</p>
+          <a class="fact-source" href="https://www.computerhistory.org/tdih/February/14/" target="_blank" rel="noreferrer">Source: Computer History Museum <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="fact-card reveal">
+          <span class="fact-index">02 · COMPUTING</span>
+          <h3>The first ARPANET message</h3>
+          <p>In 1969, UCLA meant to send “LOGIN.” The system crashed after the first two letters arrived: “LO.”</p>
+          <a class="fact-source" href="https://chancellor.ucla.edu/writings-speeches/a-milestone-in-technology" target="_blank" rel="noreferrer">Source: UCLA <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="fact-card reveal">
+          <span class="fact-index">03 · FUTURE COMPUTING</span>
+          <h3>Bits with a quantum twist</h3>
+          <p>A qubit can be in a superposition of 0 and 1 — a quantum combination of both. When measured, it gives one result: 0 or 1.</p>
+          <a class="fact-source" href="https://quantum.cloud.ibm.com/learning/en/modules/quantum-mechanics/get-started-with-qiskit" target="_blank" rel="noreferrer">Source: IBM Quantum Learning <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="fact-card reveal">
+          <span class="fact-index">04 · SPACE ROBOTS</span>
+          <h3>A rover with 23 cameras</h3>
+          <p>NASA’s Mars 2020 spacecraft carried 23 cameras across Perseverance, its landing system, and other parts.</p>
+          <a class="fact-source" href="https://www.nasa.gov/centers-and-facilities/jpl/7-things-to-know-about-the-mars-2020-perseverance-rover-mission/" target="_blank" rel="noreferrer">Source: NASA <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <div class="section-divider wrap reveal" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <section class="topic-section wrap" id="ai" aria-labelledby="ai-title">
+      <div class="section-copy reveal">
+        <p class="eyebrow"><span class="section-index">01</span> THINKING MACHINES</p>
+        <h2 id="ai-title">Artificial <span class="gradient-text">Intelligence</span></h2>
+        <p class="section-intro">Artificial intelligence, or AI, is technology that finds patterns in information to help with tasks that usually need human thinking.</p>
+        <div class="feature-grid">
+          <article class="mini-card tilt-card reveal"><span class="mini-icon cyan-icon" aria-hidden="true">✧</span><h3>Learn &amp; create</h3><p>AI can explain a tricky idea, translate words, or help brainstorm a story.</p></article>
+          <article class="mini-card tilt-card reveal"><span class="mini-icon pink-icon" aria-hidden="true">✚</span><h3>Support health</h3><p>Doctors can use AI tools to spot patterns in medical images and information.</p></article>
+        </div>
+        <p class="fact-note"><span class="fact-star" aria-hidden="true">✦</span><span><b>Cool fact</b> — Some AI systems learn to recognize objects by studying many labeled examples.</span></p>
+      </div>
+      <div class="art-panel brain-panel reveal tilt-card">
+        <div class="art-label"><span class="status-dot"></span> NEURAL NETWORK <span class="art-number">01 / 03</span></div>
+        <img class="panel-photo" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="" aria-hidden="true" loading="lazy">
+        <svg class="brain-art" viewBox="0 0 430 350" role="img" aria-labelledby="brain-title brain-desc">
+          <title id="brain-title">An AI brain made of connected nodes</title><desc id="brain-desc">A glowing brain outline with cyan and violet points linked by lines.</desc>
+          <defs>
+            <linearGradient id="brain-stroke" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#7C3AED"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+            <radialGradient id="brain-fill"><stop stop-color="#22D3EE" stop-opacity=".2"/><stop offset="1" stop-color="#7C3AED" stop-opacity=".02"/></radialGradient>
+            <filter id="brain-glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path d="M213 77c-16-29-63-26-77 8-31-4-51 24-42 51-26 21-18 59 8 70-2 29 26 47 49 37 18 25 48 25 63 5V77Zm4 0c16-29 63-26 77 8 31-4 51 24 42 51 26 21 18 59-8 70 2 29-26 47-49 37-18 25-48 25-63 5V77Z" fill="url(#brain-fill)" stroke="url(#brain-stroke)" stroke-width="3" filter="url(#brain-glow)"/>
+          <g stroke="#8eeafa" stroke-opacity=".42" stroke-width="1.5"><path d="m111 137 49-29 40 39-49 37-40-47 35 92 54-82-22 101M321 137l-49-29-40 39 49 37 40-47-35 92-54-82 22 101M160 108l112 0M151 184l121 0M159 245l113-61M200 147l29 86M230 147l-30 86"/></g>
+          <g fill="#d9fbff" filter="url(#brain-glow)"><circle cx="111" cy="137" r="5"/><circle cx="160" cy="108" r="6"/><circle cx="200" cy="147" r="5"/><circle cx="240" cy="147" r="5"/><circle cx="272" cy="108" r="6"/><circle cx="321" cy="137" r="5"/><circle cx="151" cy="184" r="5"/><circle cx="272" cy="184" r="5"/><circle cx="159" cy="245" r="5"/><circle cx="272" cy="245" r="5"/><circle cx="229" cy="233" r="6"/></g>
+          <g font-family="monospace" font-size="10" fill="#8aa2c9"><text x="32" y="126">INPUT</text><text x="344" y="126">LEARN</text><text x="182" y="285">OUTPUT</text></g>
+          <circle cx="214" cy="172" r="125" fill="none" stroke="#7C3AED" stroke-opacity=".17" stroke-dasharray="2 8"/>
+        </svg>
+        <div class="photo-strip" aria-hidden="true"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy"></div>
+        <div class="art-footer"><span>CONNECTED IDEAS</span><span class="tiny-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+    </section>
+
+    <section class="topic-section topic-reverse wrap" id="robots" aria-labelledby="robots-title">
+      <div class="art-panel robot-panel reveal tilt-card">
+        <div class="art-label"><span class="status-dot pink-dot"></span> HUMAN + ROBOT <span class="art-number">02 / 03</span></div>
+        <img class="panel-photo" src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="" aria-hidden="true" loading="lazy">
+        <svg class="robot-art" viewBox="0 0 430 350" role="img" aria-labelledby="robot-title robot-desc">
+          <title id="robot-title">A friendly helper robot</title><desc id="robot-desc">A friendly silver robot with glowing cyan eyes reaches out to help.</desc>
+          <defs>
+            <linearGradient id="bot-metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9eaff"/><stop offset=".4" stop-color="#8295c4"/><stop offset="1" stop-color="#30386e"/></linearGradient>
+            <linearGradient id="bot-glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+            <filter id="bot-glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <ellipse cx="212" cy="296" rx="126" ry="18" fill="#22D3EE" opacity=".13"/>
+          <path d="M150 232c-36 9-57 30-56 58l-24 13c-10 6-4 20 7 18l38-8 20-24 42-12M278 230c36 7 60 29 61 54l29 12c11 5 7 20-5 19l-44-7-24-24-43-9" fill="url(#bot-metal)" stroke="#a5f3fc" stroke-opacity=".8" stroke-width="3"/>
+          <path d="M164 204h99l31 84H134l30-84Z" fill="url(#bot-metal)" stroke="#bcecff" stroke-opacity=".7" stroke-width="3"/>
+          <path d="M197 207h34v28c0 9-34 9-34 0v-28Z" fill="#17204a" stroke="#a5f3fc" stroke-opacity=".5" stroke-width="2"/>
+          <rect x="134" y="92" width="159" height="122" rx="38" fill="url(#bot-metal)" stroke="#d9f6ff" stroke-opacity=".76" stroke-width="3"/>
+          <rect x="151" y="111" width="125" height="80" rx="25" fill="#101735" stroke="#22D3EE" stroke-opacity=".58" stroke-width="2"/>
+          <g filter="url(#bot-glow)" fill="#a5f3fc"><ellipse cx="184" cy="150" rx="12" ry="15"/><ellipse cx="241" cy="150" rx="12" ry="15"/></g>
+          <path d="M194 172c11 11 27 11 38 0" fill="none" stroke="#f472b6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M211 92V69c0-13 18-13 18 0v23" stroke="#a5f3fc" stroke-width="4"/><circle cx="220" cy="60" r="8" fill="#F472B6" filter="url(#bot-glow)"/>
+          <path d="M120 124h14M293 124h14" stroke="#22D3EE" stroke-width="5" stroke-linecap="round"/>
+          <path d="M170 284h34v20h-34zM222 284h34v20h-34z" fill="#313c78" stroke="#a5f3fc" stroke-opacity=".7" stroke-width="2"/>
+          <circle cx="105" cy="100" r="4" fill="#FBBF24"/><path d="m323 92 4 9 10 1-8 6 3 10-9-6-8 6 3-10-8-6 10-1z" fill="#22D3EE" opacity=".75"/>
+        </svg>
+        <div class="photo-strip" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+        </div>
+        <div class="art-footer"><span>PEOPLE LEAD · ROBOTS ASSIST</span><span class="tiny-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+      <div class="section-copy reveal">
+        <p class="eyebrow"><span class="section-index pink-index">02</span> SMARTER TOOLS</p>
+        <h2 id="robots-title">Robots &amp; <span class="gradient-text">Automation</span></h2>
+        <p class="section-intro">Robots are machines built to do jobs. Some follow exact instructions, while others use sensors to react to the world around them.</p>
+        <div class="feature-grid">
+          <article class="mini-card tilt-card reveal"><span class="mini-icon violet-icon" aria-hidden="true">⌘</span><h3>Many places</h3><p>Robots can assemble cars, move supplies in hospitals, or vacuum floors at home.</p></article>
+          <article class="mini-card tilt-card reveal"><span class="mini-icon cyan-icon" aria-hidden="true">♡</span><h3>People matter</h3><p>Robots are useful helpers, while people bring care, ideas, and good judgment.</p></article>
+        </div>
+        <p class="fact-note"><span class="fact-star pink-star" aria-hidden="true">✦</span><span><b>Think about it</b> — What would you ask a robot to help with, and what should a person decide?</span></p>
+      </div>
+    </section>
+
+    <section class="topic-section wrap" id="cities" aria-labelledby="cities-title">
+      <div class="section-copy reveal">
+        <p class="eyebrow"><span class="section-index gold-index">03</span> BIGGER POSSIBILITIES</p>
+        <h2 id="cities-title">Space &amp; <span class="gradient-text">Smart Cities</span></h2>
+        <p class="section-intro">New technology can help us explore beyond Earth and make life in our communities cleaner, safer, and more connected.</p>
+        <div class="feature-grid">
+          <article class="mini-card tilt-card reveal"><span class="mini-icon pink-icon" aria-hidden="true">✧</span><h3>Explore space</h3><p>Robotic spacecraft study distant planets and send pictures and data back to Earth.</p></article>
+          <article class="mini-card tilt-card reveal"><span class="mini-icon gold-icon" aria-hidden="true">⌂</span><h3>Care for Earth</h3><p>Solar panels, efficient buildings, and smart sensors can help save energy.</p></article>
+        </div>
+        <p class="fact-note"><span class="fact-star gold-star" aria-hidden="true">✦</span><span><b>One goal</b> — Design technology that helps people while also caring for our planet.</span></p>
+      </div>
+      <div class="art-panel city-panel reveal tilt-card">
+        <div class="art-label"><span class="status-dot gold-dot"></span> TOMORROW, DESIGNED <span class="art-number">03 / 03</span></div>
+        <img class="panel-photo" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="" aria-hidden="true" loading="lazy">
+        <svg class="city-art" viewBox="0 0 430 350" role="img" aria-labelledby="city-title city-desc">
+          <title id="city-title">A clean, connected city beneath a rocket</title><desc id="city-desc">A small rocket flies over a glowing smart city with solar panels and wind turbines.</desc>
+          <defs>
+            <linearGradient id="city-sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7C3AED" stop-opacity=".36"/><stop offset="1" stop-color="#22D3EE" stop-opacity=".04"/></linearGradient>
+            <linearGradient id="city-building" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2a3670"/><stop offset="1" stop-color="#101735"/></linearGradient>
+            <linearGradient id="rocket-body" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#8ceafa"/></linearGradient>
+            <filter id="city-glow"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <rect x="36" y="40" width="358" height="272" rx="110" fill="url(#city-sky)"/>
+          <circle cx="324" cy="87" r="24" fill="#FBBF24" opacity=".16"/><circle cx="324" cy="87" r="8" fill="#FBBF24" opacity=".8" filter="url(#city-glow)"/>
+          <g transform="translate(100 54) rotate(36)"><path d="M42 2c24 18 30 52 0 78C12 54 18 20 42 2Z" fill="url(#rocket-body)"/><circle cx="42" cy="37" r="9" fill="#7C3AED" stroke="#22D3EE" stroke-width="3"/><path d="m22 57-16 20 27-7M62 57l16 20-27-7" fill="#F472B6"/><path d="m34 76 8 27 8-27" fill="#FBBF24" opacity=".85"/></g>
+          <g fill="url(#city-building)" stroke="#6174bc" stroke-opacity=".65" stroke-width="2"><path d="M51 199h53v113H51zM111 154h65v158h-65zM182 187h49v125h-49zM238 130h67v182h-67zM312 177h62v135h-62z"/></g>
+          <g fill="#22D3EE" opacity=".8"><path d="M64 212h8v12h-8zM83 212h8v12h-8zM125 171h8v12h-8zM145 171h8v12h-8zM253 151h9v14h-9zM278 151h9v14h-9zM328 193h8v12h-8zM349 193h8v12h-8z"/><path d="M64 240h8v12h-8zM125 201h8v12h-8zM145 201h8v12h-8zM253 181h9v14h-9zM278 181h9v14h-9zM328 222h8v12h-8zM349 222h8v12h-8z" opacity=".5"/></g>
+          <path d="M34 312h362" stroke="#22D3EE" stroke-opacity=".65" stroke-width="2"/>
+          <path d="M73 190v-28m0 0-14-13m14 13 17-10m-17 10-2-20M354 170v-34m0 0-18-14m18 14 17-13m-17 13-2-20" stroke="#a5f3fc" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="292" cy="96" r="2" fill="#fff"/><circle cx="240" cy="73" r="3" fill="#fff"/><circle cx="365" cy="114" r="2" fill="#fff"/>
+        </svg>
+        <div class="photo-strip" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" loading="lazy">
+        </div>
+        <div class="art-footer"><span>EXPLORE · CONNECT · RENEW</span><span class="tiny-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="section-heading reveal"><p class="eyebrow"><span class="status-dot"></span> FROM PAST IDEAS TO TOMORROW</p><h2 id="timeline-title">Technology <span class="gradient-text">Toward 2040</span></h2><p class="section-intro">Follow the ideas that brought us here, then explore what could come next. Click a year to park the glowing marker on that stop.</p></div>
+        <ol class="timeline">
+          <li class="timeline-item reveal"><span class="timeline-dot"></span><button class="timeline-year" type="button" aria-pressed="false">1946</button><div class="timeline-card"><img class="timeline-image" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" aria-hidden="true" loading="lazy"><h3>Electronic computing begins</h3><p>ENIAC proved that electronic machines could tackle complex calculations.</p></div></li>
+          <li class="timeline-item reveal"><span class="timeline-dot"></span><button class="timeline-year" type="button" aria-pressed="false">1969</button><div class="timeline-card"><img class="timeline-image" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" aria-hidden="true" loading="lazy"><h3>The first digital connection</h3><p>ARPANET sent its first message, opening a path toward a connected world.</p></div></li>
+          <li class="timeline-item reveal"><span class="timeline-dot"></span><button class="timeline-year" type="button" aria-pressed="false">TODAY</button><div class="timeline-card"><img class="timeline-image" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" aria-hidden="true" loading="lazy"><h3>Computing is everywhere</h3><p>Phones, cloud computing, and AI help people learn, create, and connect.</p></div></li>
+          <li class="timeline-item reveal is-active"><span class="timeline-dot future-dot"></span><button class="timeline-year" type="button" aria-pressed="true">2040</button><div class="timeline-card"><img class="timeline-image" src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="" aria-hidden="true" loading="lazy"><h3>Your choices shape the future</h3><p>AI, helpful robots, and cleaner computing could make life better when people design them responsibly.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="impact-section" id="impact" aria-labelledby="impact-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="status-dot"></span> TECHNOLOGY IN REAL LIFE</p>
+          <h2 id="impact-title">The <span class="gradient-text">Impact</span></h2>
+          <p class="section-intro">Technology can make life easier, but using it well means understanding both the benefits and the risks.</p>
+        </div>
+        <div class="impact-grid">
+          <article class="impact-card reveal">
+            <p class="impact-kicker">THE GOOD SIDE</p>
+            <h3>Advantages</h3>
+            <ul>
+              <li>Quick access to information, learning tools, and people around the world.</li>
+              <li>Accessibility features like captions, translation, and speech-to-text help more people take part.</li>
+              <li>Computers can handle repetitive work, leaving people more time to solve problems and create.</li>
+            </ul>
+          </article>
+          <article class="impact-card impact-card-caution reveal">
+            <p class="impact-kicker">THINGS TO WATCH</p>
+            <h3>Disadvantages</h3>
+            <ul>
+              <li>AI can give incorrect answers that sound convincing, so important facts need checking.</li>
+              <li>Too much screen time can distract us and interrupt sleep or time with other people.</li>
+              <li>Sharing personal information or relying on tools without checking can put privacy and fairness at risk.</li>
+            </ul>
+          </article>
+          <article class="impact-card reveal">
+            <p class="impact-kicker">AT HOME &amp; IN OUR COMMUNITIES</p>
+            <h3>Daily life</h3>
+            <p>Maps help us find places, messaging keeps families connected, and online services make everyday tasks quicker. Smart tools can also help manage energy and health.</p>
+            <p class="impact-note">The trade-off: these tools depend on devices, networks, and personal data. Keep a balance and think before sharing.</p>
+          </article>
+          <article class="impact-card reveal">
+            <p class="impact-kicker">IN THE CLASSROOM</p>
+            <h3>Students &amp; teachers</h3>
+            <div class="impact-audience">
+              <div>
+                <h4>For students</h4>
+                <p>Use technology to practise, brainstorm, translate, and get another explanation. Check sources and show your own thinking.</p>
+              </div>
+              <div>
+                <h4>For teachers</h4>
+                <p>Digital tools can help prepare activities and different practice tasks. Teachers still guide learning, check understanding, and protect student privacy.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-quiz-section wrap" id="tech-quiz" aria-labelledby="tech-quiz-title">
+      <div class="quiz-heading reveal">
+        <p class="eyebrow"><span class="status-dot pink-dot"></span> INTERACTIVE QUIZ · QUICK CHALLENGE</p>
+        <h2 id="tech-quiz-title">How much do you <span class="gradient-text">know?</span></h2>
+        <p class="section-intro">Take five quick questions about computers, AI, robots, and space technology. Every answer comes with a short explanation.</p>
+      </div>
+      <div class="quiz-card reveal" id="tech-quiz-card">
+        <div class="quiz-top">
+          <span class="quiz-progress-label" id="quiz-progress-label">QUESTION 1 OF 5</span>
+          <div class="quiz-progress" id="quiz-progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1"><span id="quiz-progress-bar"></span></div>
+          <span class="quiz-score" id="quiz-score">0 POINTS</span>
+        </div>
+        <div id="quiz-play">
+          <h3 class="quiz-question" id="quiz-question" tabindex="-1" aria-live="polite">Which computer was unveiled in 1946?</h3>
+          <div class="quiz-options" id="quiz-options"></div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite">Pick an answer to see why it matters.</p>
+          <div class="quiz-actions"><button class="button" id="quiz-next" type="button" hidden>Next question <span aria-hidden="true">→</span></button></div>
+        </div>
+        <div class="quiz-finish" id="quiz-finish" hidden>
+          <span class="quiz-finish-score" id="quiz-finish-score">0 / 5</span>
+          <h3 id="quiz-finish-title" tabindex="-1">Nice exploring!</h3>
+          <p id="quiz-finish-copy" aria-live="polite"></p>
+          <button class="button" id="quiz-restart" type="button">Play again <span aria-hidden="true">↻</span></button>
+        </div>
+      </div>
+      <p class="quiz-note">A curious mind is the best tool in the lab. Try again to beat your score.</p>
+    </section>
+
+    <section class="mission-deck-section wrap" id="missions" aria-labelledby="mission-deck-title">
+      <div class="mission-deck-heading reveal">
+        <p class="eyebrow"><span class="status-dot gold-dot"></span> SMALL MISSIONS · REAL WORLD</p>
+        <h2 id="mission-deck-title">Try one idea <span class="gradient-text">today</span></h2>
+        <p class="section-intro">Short, safe challenges turn what you learned into something you can notice, sketch, or check.</p>
+      </div>
+      <div class="mission-progress-card reveal">
+        <div class="mission-progress-copy"><span>YOUR MISSION BOARD</span><b id="mission-progress-label">0 OF 3 COMPLETE</b></div>
+        <div class="mission-progress" id="mission-progress" role="progressbar" aria-label="Missions completed" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="mission-progress-bar"></span></div>
+      </div>
+      <div class="mission-grid">
+        <article class="mission-card reveal" data-mission-card>
+          <div class="mission-card-top"><span class="mission-icon" aria-hidden="true">✳</span><span>10 MIN · THINK CLEARLY</span></div>
+          <h3>Check an AI answer</h3>
+          <p>Ask a general question, then compare the answer with a trusted source. Don’t share personal details.</p>
+          <button class="mission-toggle" type="button" aria-pressed="false"><span>Mark as tried</span><i aria-hidden="true">✓</i></button>
+        </article>
+        <article class="mission-card reveal" data-mission-card>
+          <div class="mission-card-top"><span class="mission-icon mission-icon-coral" aria-hidden="true">⌂</span><span>5 MIN · NOTICE</span></div>
+          <h3>Be an energy scout</h3>
+          <p>With permission, spot one way a room could save energy. Suggest a safe change to an adult.</p>
+          <button class="mission-toggle" type="button" aria-pressed="false"><span>Mark as tried</span><i aria-hidden="true">✓</i></button>
+        </article>
+        <article class="mission-card reveal" data-mission-card>
+          <div class="mission-card-top"><span class="mission-icon mission-icon-violet" aria-hidden="true">◇</span><span>10 MIN · DESIGN</span></div>
+          <h3>Make a sign easier</h3>
+          <p>Sketch a clearer school sign. Ask someone if your version is easier to read and understand.</p>
+          <button class="mission-toggle" type="button" aria-pressed="false"><span>Mark as tried</span><i aria-hidden="true">✓</i></button>
+        </article>
+      </div>
+      <p class="mission-note">Progress stays in this page session and resets when you reload.</p>
+    </section>
+
+    <section class="idea-lab-section wrap" id="idea-lab" aria-labelledby="idea-lab-title">
+      <div class="idea-lab-heading reveal">
+        <p class="eyebrow"><span class="status-dot"></span> INTERACTIVE APP · IDEA LAB</p>
+        <h2 id="idea-lab-title">Make an idea <span class="gradient-text">real</span></h2>
+        <p class="section-intro">Choose a real-world challenge and a technology. Get an invention plus a three-step starter plan you can sketch, explain, or improve.</p>
+      </div>
+      <div class="idea-lab-grid">
+        <form class="idea-builder reveal" id="idea-builder">
+          <label class="idea-problem-label" for="idea-problem">What real problem have you noticed?
+            <textarea id="idea-problem" name="problem" maxlength="120" rows="3" placeholder="Example: Our classroom plants dry out during weekends" aria-describedby="idea-problem-note idea-problem-count"></textarea>
+            <span class="idea-problem-meta"><span id="idea-problem-note">Keep it short; don’t include names or private details.</span><output id="idea-problem-count" aria-live="off">0 / 120</output></span>
+          </label>
+          <label for="idea-challenge">What should it help with?
+            <select id="idea-challenge" name="challenge">
+              <option value="learning">Make learning easier</option>
+              <option value="energy">Save energy</option>
+              <option value="nature">Protect nature</option>
+              <option value="travel">Make travel safer</option>
+            </select>
+          </label>
+          <label for="idea-technology">Choose a technology
+            <select id="idea-technology" name="technology">
+              <option value="ai">Artificial intelligence</option>
+              <option value="robot">Robots</option>
+              <option value="sensor">Smart sensors</option>
+              <option value="satellite">Satellite images</option>
+            </select>
+          </label>
+          <button class="button idea-submit" type="submit"><span>Build my prototype</span><span aria-hidden="true">✦</span></button>
+          <p class="idea-hint">Change either choice to build a new invention and prototype plan.</p>
+          <noscript><p class="idea-hint">Turn on JavaScript to use the Idea Lab.</p></noscript>
+        </form>
+        <article class="idea-result reveal" id="idea-result" aria-label="Generated invention idea">
+          <div class="idea-result-top"><span class="idea-result-label"><i></i> YOUR BUILD</span><span class="idea-result-number" id="idea-number">IDEA 00</span></div>
+          <div class="idea-result-copy">
+            <p class="idea-result-tech" id="idea-result-tech">READY WHEN YOU ARE</p>
+            <h3 id="idea-result-title" aria-live="polite">Your idea starts here</h3>
+            <p class="idea-result-description" id="idea-result-description">Choose a challenge and a technology, then build your first prototype plan.</p>
+            <div class="idea-problem-focus" id="idea-problem-focus" aria-live="polite" aria-atomic="true" hidden><span>THE PROBLEM YOU NOTICED</span><p id="idea-problem-preview"></p></div>
+            <div class="idea-blueprint" aria-label="Three steps to prototype your idea">
+              <div class="idea-blueprint-top"><span>YOUR FIRST PROTOTYPE</span><b>3 SIMPLE STEPS</b></div>
+              <ol class="idea-blueprint-list">
+                <li><span>01</span><p id="idea-step-one">Choose one small problem you would like to make easier.</p></li>
+                <li><span>02</span><p id="idea-step-two">Sketch what your invention might do.</p></li>
+                <li><span>03</span><p id="idea-step-three">Ask someone you trust how to make the idea safer and clearer.</p></li>
+              </ol>
+            </div>
+            <div class="idea-safety"><span>SMART DESIGN CHECK</span><p id="idea-result-safety">Useful inventions help people while respecting their safety and privacy.</p></div>
+            <div class="idea-copy-row"><button class="button button-small idea-copy-button" id="idea-copy" type="button" disabled>Copy project plan <span aria-hidden="true">↗</span></button><p class="idea-copy-status" id="idea-copy-status" role="status">Build an idea to get a plan you can take to class.</p></div>
+            <textarea class="idea-copy-fallback" id="idea-copy-fallback" rows="7" readonly aria-label="Project plan text to copy" hidden></textarea>
+          </div>
+          <span class="idea-orbit idea-orbit-one" aria-hidden="true"></span>
+          <span class="idea-orbit idea-orbit-two" aria-hidden="true"></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="path-finder-section wrap" id="path-finder" aria-labelledby="path-finder-title">
+      <div class="path-finder-heading reveal">
+        <p class="eyebrow"><span class="status-dot pink-dot"></span> INTERACTIVE APP · PATH FINDER</p>
+        <h2 id="path-finder-title">Curiosity can take <span class="gradient-text">you anywhere</span></h2>
+        <p class="section-intro">Pick what sounds fun and discover a future-tech role with a mini mission you can try today.</p>
+      </div>
+      <div class="path-finder-app reveal">
+        <div class="path-choices" role="group" aria-label="Choose what you would like to do">
+          <p class="path-prompt">I’d like to…</p>
+          <button class="path-choice is-active" type="button" data-path="space" aria-pressed="true"><span class="path-choice-icon" aria-hidden="true">✳</span><span>Explore space</span></button>
+          <button class="path-choice" type="button" data-path="build" aria-pressed="false"><span class="path-choice-icon" aria-hidden="true">⚙</span><span>Build helpful machines</span></button>
+          <button class="path-choice" type="button" data-path="nature" aria-pressed="false"><span class="path-choice-icon" aria-hidden="true">❋</span><span>Protect nature</span></button>
+          <button class="path-choice" type="button" data-path="design" aria-pressed="false"><span class="path-choice-icon" aria-hidden="true">◇</span><span>Design for people</span></button>
+        </div>
+        <article class="path-result" id="path-result" aria-live="polite" aria-atomic="true">
+          <div class="path-result-top"><span>YOUR POSSIBLE PATH</span><span>01 / 04</span></div>
+          <div class="path-result-copy">
+            <p class="path-result-field" id="path-field">SPACE EXPLORATION</p>
+            <h3 id="path-role">Planetary scientist</h3>
+            <p class="path-result-description" id="path-description">Studies planets and moons using clues from spacecraft, cameras, and data.</p>
+            <div class="path-mission"><span>TRY THIS MINI MISSION</span><p id="path-mission">Compare two public images of Mars and write down one change you notice.</p></div>
+          </div>
+          <div class="path-skills" id="path-skills" aria-label="Skills used in this role"><span>Notice patterns</span><span>Ask questions</span><span>Explore data</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-section wrap" id="future" aria-labelledby="closing-title">
+      <div class="closing-card reveal">
+        <div class="closing-orb" aria-hidden="true"></div>
+        <p class="eyebrow"><span class="status-dot pink-dot"></span> YOUR TURN TO IMAGINE</p>
+        <h2 id="closing-title">Turn Curiosity <span class="gradient-text">Into an Idea</span></h2>
+        <p>Pick a small problem at school or home. Imagine a tool that could help, then ask who it helps and how to make it safe.</p>
+        <ol class="idea-steps" aria-label="Three steps to imagine a useful invention">
+          <li><span>01</span><div><b>Notice</b><small>Find a problem worth solving</small></div></li>
+          <li><span>02</span><div><b>Imagine</b><small>Sketch a tool that could help</small></div></li>
+          <li><span>03</span><div><b>Improve</b><small>Make it safer and kinder</small></div></li>
+        </ol>
+        <a class="button" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Start with AI in ChatGPT (opens in a new tab)">Start with AI <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap reveal">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">✳</span> FUTURE<span class="brand-dot">.</span>TECH</a>
+      <p>Made with curiosity for <b>Computer Week</b> · 2026</p>
+      <p class="student-credit">CLASS 7 <span>·</span> FUTURE THINKERS</p>
+    </div>
+  </footer>
+</body>
+</html>
